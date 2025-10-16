@@ -1,0 +1,23 @@
+
+:root{--bg:#0f172a;--card:#0b1220;--accent:#ff2d55;--muted:#9aa4b2;--glass: rgba(255,255,255,0.03)}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;margin:0;background:linear-gradient(180deg,#071029 0%, #071a2b 100%);color:#e6eef8;min-height:100vh}
+.topbar{padding:12px 16px;background:rgba(255,255,255,0.02);border-bottom:1px solid rgba(255,255,255,0.03)}
+.topbar h1{font-size:18px}
+.container{padding:18px;display:grid;grid-template-columns:1fr;gap:16px;max-width:980px;margin:0 auto}
+.recharge, .login, .admin{background:var(--glass);padding:16px;border-radius:12px;box-shadow:0 6px 24px rgba(2,6,23,0.6)}
+.offers{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.offer{background:#071126;padding:10px;border-radius:8px;min-width:120px;flex:1 1 120px;text-align:center}
+.offer .qty{font-weight:700;font-size:14px}
+.offer .price{margin-top:6px;color:var(--muted)}
+.offer button{margin-top:8px;padding:8px 10px;border-radius:8px;border:0;background:linear-gradient(90deg,#ff7a7a,#ff2d55);color:#fff}
+.promo{display:flex;gap:12px;align-items:center;margin-top:12px}
+.promo img.promo-icon{width:52px;height:52px;border-radius:12px;background:#fff;padding:6px}
+.mobile-thumb img{width:120px;border-radius:18px;display:block;margin-bottom:8px}
+.special{margin-top:12px;padding:10px;background:linear-gradient(90deg,rgba(255,255,255,0.03),rgba(255,255,255,0.01));border-radius:8px}
+.login form{display:flex;flex-direction:column;gap:8px}
+.login label{display:flex;flex-direction:column;font-size:13px;color:var(--muted)}
+.login input{padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+.footer{padding:12px;text-align:center;color:var(--muted);opacity:0.95}
+img.arc{width:64px;opacity:0.8;margin-top:8px}
+@media(min-width:780px){ .container{grid-template-columns:2fr 1fr} }
